@@ -6,8 +6,8 @@ juddfoundation.org's redesigned wordpress site
 * Create a new branch for each feature.
 * Develop and test locally, on the environment outlined below.
 * Commit your changes to your branch.
-* Initiate a pull request when the changes are ready. (If needed: https://help.github.com/articles/using-pull-requests/)
-* SubjectMatter team will review and merge your requests.
+* Initiate a pull request when the changes are ready.
+* Lead developer will review and merge your requests.
 
 ## Server Details
 JUDD runs on the latest version of WordPress - 4.6 
